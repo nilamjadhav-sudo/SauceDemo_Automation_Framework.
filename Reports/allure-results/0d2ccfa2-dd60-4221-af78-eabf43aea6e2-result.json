@@ -1,0 +1,40 @@
+{
+  "uuid": "0d2ccfa2-dd60-4221-af78-eabf43aea6e2",
+  "name": "Login with JSON data",
+  "historyId": "bf41fb8f32d06b680bce9f4536a583c3:5bd835b0d6b1d4ada3b9f0db936e82c8",
+  "status": "skipped",
+  "statusDetails": {},
+  "stage": "finished",
+  "steps": [],
+  "attachments": [],
+  "parameters": [{ "name": "Project", "value": "chromium" }],
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    {
+      "name": "package",
+      "value": "automation-testing-framework-5th-sept.Login_Param_JSONData.spec.js"
+    },
+    {
+      "name": "_fallbackTestCaseId",
+      "value": "e00b09755a2ccbed1ee9da49ca28d3d5"
+    },
+    {
+      "name": "titlePath",
+      "value": " > chromium > Login_Param_JSONData.spec.js"
+    },
+    { "name": "host", "value": "Rahul" },
+    { "name": "thread", "value": "pid-23640-worker--1" },
+    { "name": "parentSuite", "value": "chromium" },
+    { "name": "suite", "value": "Login_Param_JSONData.spec.js" }
+  ],
+  "links": [],
+  "start": 1797529481058,
+  "testCaseId": "bf41fb8f32d06b680bce9f4536a583c3",
+  "fullName": "Login_Param_JSONData.spec.js › Login with JSON data",
+  "titlePath": [
+    "automation-testing-framework-5th-sept",
+    "Login_Param_JSONData.spec.js"
+  ],
+  "stop": 1797529481058
+}

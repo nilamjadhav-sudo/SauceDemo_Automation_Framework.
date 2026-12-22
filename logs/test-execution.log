@@ -1,0 +1,457 @@
+2026-12-16 16:28:20 ✓ [PASS] Test passed: Sauce Demo login with Fixture
+2026-12-16 16:28:21 ✓ [PASS] Test passed: sauce Demo Inventory page
+2026-12-16 16:28:22 ✓ [PASS] Test passed: Sauce Demo login with locator
+2026-12-16 16:28:22 ✓ [PASS] Test passed: Sauce Demo login with POM
+2026-12-16 19:11:35 ✓ [PASS] Test passed: Sauce Demo login with Fixture
+2026-12-16 19:11:35 ✓ [PASS] Test passed: sauce Demo Inventory page
+2026-12-16 19:11:36 ✓ [PASS] Test passed: Sauce Demo login with POM
+2026-12-16 19:11:36 ✓ [PASS] Test passed: Sauce Demo login with locator
+2026-12-16 20:16:40 ✓ [PASS] Test passed: sauce Demo Inventory page
+2026-12-16 20:16:41 ✓ [PASS] Test passed: Sauce Demo login with Fixture
+2026-12-16 20:16:43 ✓ [PASS] Test passed: Sauce Demo login with locator
+2026-12-16 20:16:44 ✓ [PASS] Test passed: Sauce Demo login with POM
+2026-12-16 22:24:35 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-16 22:25:16 ✓ [PASS] Test passed: sauce Demo Inventory page
+2026-12-16 22:26:27 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-16 22:27:27 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-16 22:28:58 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-16 22:29:25 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-16 22:30:49 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-16 22:32:12 ✓ [PASS] Test passed: sauce Demo Inventory page
+2026-12-16 22:37:24 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-16 22:38:14 ✓ [PASS] Test passed: sauce Demo Inventory page
+2026-12-16 23:38:41 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-16 23:38:42 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-16 23:38:48 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-16 23:55:15 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-16 23:55:15 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-16 23:55:17 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-16 23:57:42 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-16 23:57:43 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-16 23:57:49 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-16 23:59:53 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-16 23:59:53 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-16 23:59:59 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 00:04:31 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 00:04:31 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 00:04:37 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 00:05:20 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 00:05:21 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 00:05:28 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 00:06:16 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 00:06:16 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 00:06:25 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 00:07:00 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 00:07:01 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 00:07:06 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 00:09:45 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 00:09:46 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 00:09:51 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 00:11:13 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 00:11:14 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 00:11:19 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 00:11:53 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 00:11:53 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 00:12:02 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 23:04:01 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:04:01 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:04:10 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 23:14:41 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:14:41 ℹ [INFO] Test skipped: Login with JSON data
+2026-12-17 23:15:38 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:18:58 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:20:16 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:20:54 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:20:54 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:20:54 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:20:59 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-17 23:20:59 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-17 23:22:10 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:22:11 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:22:11 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:22:11 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:22:15 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-17 23:22:15 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-17 23:22:17 ✓ [PASS] Test passed: Valid user lockedOut can log in
+2026-12-17 23:29:35 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:32:55 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:34:15 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:35:55 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:35:55 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:35:55 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-17 23:36:02 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-17 23:36:02 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-19 16:57:07 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 16:57:08 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 16:57:08 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 16:57:08 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 16:57:14 ✓ [PASS] Test passed: Invalid user lockedOut can log in
+2026-12-19 16:57:14 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-19 16:57:14 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-19 16:57:53 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 16:57:53 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 16:57:53 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 16:57:53 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 16:58:00 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-19 16:58:01 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-19 16:58:06 ✗ [FAIL] Test failed: Invalid user lockedOut can log in
+2026-12-19 17:14:54 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:14:55 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:14:55 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:14:55 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:14:55 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:14:55 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:14:59 ✓ [PASS] Test passed: Invalid user lockedOut can log in
+2026-12-19 17:14:59 ✓ [PASS] Test passed: Invalid user invaliduser can log in
+2026-12-19 17:15:01 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-19 17:15:02 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-19 17:15:05 ✗ [FAIL] Test failed: Invalid user emptyusername can log in
+2026-12-19 17:15:41 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:15:42 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:15:42 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:15:42 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:15:42 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:15:42 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:15:46 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-19 17:15:47 ✓ [PASS] Test passed: Invalid user lockedOut can log in
+2026-12-19 17:15:48 ✓ [PASS] Test passed: Invalid user emptyusername can log in
+2026-12-19 17:15:49 ✓ [PASS] Test passed: Invalid user invaliduser can log in
+2026-12-19 17:15:50 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-19 17:16:48 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:17:11 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:17:20 ✓ [PASS] Test passed: sauce Demo Inventory page
+2026-12-19 17:17:51 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:17:51 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:17:51 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:17:51 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:17:51 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:17:52 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:17:57 ✓ [PASS] Test passed: Invalid user invaliduser can log in
+2026-12-19 17:17:58 ✓ [PASS] Test passed: Invalid user emptyusername can log in
+2026-12-19 17:17:59 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-19 17:18:00 ✓ [PASS] Test passed: Invalid user lockedOut can log in
+2026-12-19 17:18:00 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-19 17:22:53 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:22:54 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:22:54 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:22:54 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:22:54 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:22:54 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:22:59 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-19 17:22:59 ✓ [PASS] Test passed: Invalid user emptyusername can log in
+2026-12-19 17:22:59 ✓ [PASS] Test passed: Invalid user invaliduser can log in
+2026-12-19 17:23:00 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-19 17:23:00 ✓ [PASS] Test passed: Invalid user lockedOut can log in
+2026-12-19 17:28:36 ✓ [PASS] Test passed: sauce Demo Inventory page
+2026-12-19 17:38:01 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:38:02 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:38:02 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:38:02 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:38:02 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:38:02 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:38:07 ✓ [PASS] Test passed: Invalid user lockedOut can log in
+2026-12-19 17:38:07 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-19 17:38:07 ✓ [PASS] Test passed: Invalid user invaliduser can log in
+2026-12-19 17:38:07 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-19 17:38:08 ✓ [PASS] Test passed: Invalid user emptyusername can log in
+2026-12-19 17:39:08 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:39:09 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:39:09 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:39:09 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:39:09 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:39:09 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:39:16 ✓ [PASS] Test passed: Invalid user emptyusername can log in
+2026-12-19 17:39:17 ✓ [PASS] Test passed: Invalid user invaliduser can log in
+2026-12-19 17:39:17 ✓ [PASS] Test passed: Invalid user lockedOut can log in
+2026-12-19 17:39:24 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-19 17:39:24 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-19 17:45:15 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:45:16 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:45:16 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:45:16 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:45:16 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:45:16 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-19 17:45:21 ✓ [PASS] Test passed: Invalid user emptyusername can log in
+2026-12-19 17:45:22 ✓ [PASS] Test passed: Invalid user lockedOut can log in
+2026-12-19 17:45:24 ✓ [PASS] Test passed: Invalid user invaliduser can log in
+2026-12-19 17:45:28 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-19 17:45:29 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-20 13:49:44 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 13:49:45 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 13:49:45 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 13:49:45 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 13:49:45 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 13:49:45 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 13:49:55 ✓ [PASS] Test passed: Invalid user invaliduser can log in
+2026-12-20 13:49:55 ✓ [PASS] Test passed: Invalid user emptyusername can log in
+2026-12-20 13:49:56 ✓ [PASS] Test passed: Invalid user lockedOut can log in
+2026-12-20 13:49:59 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-20 13:50:03 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-20 14:02:19 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-20 14:07:52 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-20 14:11:09 ✓ [PASS] Test passed: sauce Demo Inventory page
+2026-12-20 14:17:45 ✓ [PASS] Test passed: Verify product count on inventory page
+2026-12-20 14:40:14 ✗ [FAIL] Test failed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-20 14:48:40 ✗ [FAIL] Test failed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-20 14:55:29 ✗ [FAIL] Test failed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-20 14:57:10 ✓ [PASS] Test passed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-20 15:25:29 ✗ [FAIL] Test failed: TC_INV_03 — All expected product names are present Steps
+2026-12-20 15:41:38 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 15:41:39 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 15:41:41 ✗ [FAIL] Test failed: TC_INV_03 — All expected product names are present Steps
+2026-12-20 15:44:41 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 15:44:41 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 15:44:45 ✗ [FAIL] Test failed: TC_INV_03 — All expected product names are present Steps
+2026-12-20 15:45:44 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 15:45:44 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 15:45:47 ✓ [PASS] Test passed: TC_INV_03 — All expected product names are present Steps
+2026-12-20 16:52:44 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 16:52:45 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 16:52:50 ✗ [FAIL] Test failed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 16:55:14 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 16:55:14 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 16:55:18 ✗ [FAIL] Test failed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 16:57:29 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 16:57:30 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 16:57:36 ✓ [PASS] Test passed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 17:02:52 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:02:52 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:02:55 ✓ [PASS] Test passed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 17:06:05 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:06:05 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:06:09 ✓ [PASS] Test passed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 17:07:21 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:07:22 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:07:25 ✓ [PASS] Test passed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 17:34:30 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:34:30 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:34:35 ✗ [FAIL] Test failed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 17:45:53 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:45:54 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:45:59 ✗ [FAIL] Test failed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 17:48:05 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:48:06 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:48:09 ✗ [FAIL] Test failed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 17:49:12 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:49:13 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:49:17 ✗ [FAIL] Test failed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 17:52:57 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:52:58 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:53:01 ✗ [FAIL] Test failed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 17:58:09 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:58:09 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 17:58:13 ✓ [PASS] Test passed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 18:02:16 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 18:02:17 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 18:02:19 ✓ [PASS] Test passed: TC_INV_05 — Sort by Name (Z → A) 
+2026-12-20 18:04:50 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 18:04:50 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 18:04:58 ✗ [FAIL] Test failed: TC_INV_06 — Sort by Price (low → high)
+2026-12-20 21:55:33 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 21:55:33 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 21:55:44 ✗ [FAIL] Test failed: TC_INV_06 — Sort by Price (low → high)
+2026-12-20 21:59:43 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 21:59:45 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 21:59:49 ✓ [PASS] Test passed: TC_INV_06 — Sort by Price (low → high)
+2026-12-20 22:27:30 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 22:29:33 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 22:29:34 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 22:29:41 ✓ [PASS] Test passed: TC_INV_08 — Add single product updates cart badge @smoke
+2026-12-20 22:53:52 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 22:53:53 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 22:53:57 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 22:55:03 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 22:55:03 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 22:55:15 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 22:56:11 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 22:56:11 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 22:56:21 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 22:58:47 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 22:58:48 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 22:59:03 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 23:01:13 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:01:14 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:01:30 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 23:06:11 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:06:11 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:06:27 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 23:07:03 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:07:03 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:07:18 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 23:11:22 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:11:23 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:11:28 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 23:12:52 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:12:52 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:13:08 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 23:15:05 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:15:05 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:15:15 ✓ [PASS] Test passed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 23:28:47 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:28:47 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:28:52 ✗ [FAIL] Test failed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:36:28 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:36:29 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:36:31 ✗ [FAIL] Test failed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:40:25 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:40:25 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:40:30 ✗ [FAIL] Test failed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:47:11 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:47:12 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:47:17 ✗ [FAIL] Test failed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:50:37 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:50:37 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:50:46 ✗ [FAIL] Test failed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:52:17 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:52:17 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:52:34 ✓ [PASS] Test passed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:54:40 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:54:41 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:54:50 ✗ [FAIL] Test failed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:55:22 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:55:23 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:55:31 ✗ [FAIL] Test failed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:56:35 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:56:36 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:56:46 ✗ [FAIL] Test failed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:57:41 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:57:41 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:57:57 ✓ [PASS] Test passed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:59:36 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:59:51 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-20 23:59:52 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 00:00:08 ✓ [PASS] Test passed: TC_INV_12 — Open product details page Steps: Click a product name
+2026-12-21 00:00:22 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 00:00:23 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 00:00:23 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 00:00:23 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 00:00:23 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 00:00:23 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 00:00:23 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 00:00:30 ✓ [PASS] Test passed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-21 00:00:31 ✓ [PASS] Test passed: TC_INV_05 — Sort by Name (Z → A) 
+2026-12-21 00:00:31 ✓ [PASS] Test passed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-21 00:00:31 ✓ [PASS] Test passed: TC_INV_01- Verify product count on inventory page @smoke
+2026-12-21 00:00:31 ✓ [PASS] Test passed: TC_INV_03 — All expected product names are present Steps
+2026-12-21 00:00:31 ✓ [PASS] Test passed: TC_INV_06 — Sort by Price (low → high)
+2026-12-21 00:00:33 ✓ [PASS] Test passed: TC_INV_07 — Sort by Price (high → low)
+2026-12-21 00:00:33 ✓ [PASS] Test passed: TC_INV_08 — Add single product updates cart badge @smoke
+2026-12-21 00:00:40 ✓ [PASS] Test passed: TC_INV_09 — Add multiple products updates cart badge
+2026-12-21 00:00:40 ✓ [PASS] Test passed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-21 00:00:48 ✓ [PASS] Test passed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-21 00:00:48 ✓ [PASS] Test passed: TC_INV_12 — Open product details page Steps: Click a product name
+2026-12-21 16:55:19 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 16:55:20 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 16:55:20 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 16:55:20 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 16:55:20 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 16:55:20 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 16:55:20 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 16:55:27 ✓ [PASS] Test passed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-21 16:55:27 ✓ [PASS] Test passed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-21 16:55:28 ✓ [PASS] Test passed: TC_INV_01- Verify product count on inventory page @smoke
+2026-12-21 16:55:28 ✓ [PASS] Test passed: TC_INV_05 — Sort by Name (Z → A) 
+2026-12-21 16:55:28 ✓ [PASS] Test passed: TC_INV_03 — All expected product names are present Steps
+2026-12-21 16:55:29 ✓ [PASS] Test passed: TC_INV_06 — Sort by Price (low → high)
+2026-12-21 16:55:32 ✓ [PASS] Test passed: TC_INV_08 — Add single product updates cart badge @smoke
+2026-12-21 16:55:34 ✓ [PASS] Test passed: TC_INV_07 — Sort by Price (high → low)
+2026-12-21 16:55:40 ✓ [PASS] Test passed: TC_INV_09 — Add multiple products updates cart badge
+2026-12-21 16:55:40 ✓ [PASS] Test passed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-21 16:55:46 ✓ [PASS] Test passed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-21 16:55:46 ✓ [PASS] Test passed: TC_INV_12 — Open product details page Steps: Click a product name
+2026-12-21 17:11:44 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 17:11:45 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 17:11:45 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 17:11:45 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 17:11:45 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 17:11:45 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 17:11:45 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 17:11:51 ✓ [PASS] Test passed: TC_INV_01- Verify product count on inventory page @smoke
+2026-12-21 17:11:52 ✓ [PASS] Test passed: TC_INV_05 — Sort by Name (Z → A) 
+2026-12-21 17:11:52 ✓ [PASS] Test passed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-21 17:11:52 ✓ [PASS] Test passed: TC_INV_03 — All expected product names are present Steps
+2026-12-21 17:11:52 ✓ [PASS] Test passed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-21 17:11:54 ✓ [PASS] Test passed: TC_INV_06 — Sort by Price (low → high)
+2026-12-21 17:11:55 ✓ [PASS] Test passed: TC_INV_07 — Sort by Price (high → low)
+2026-12-21 17:11:57 ✓ [PASS] Test passed: TC_INV_08 — Add single product updates cart badge @smoke
+2026-12-21 17:12:01 ✓ [PASS] Test passed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-21 17:12:04 ✓ [PASS] Test passed: TC_INV_09 — Add multiple products updates cart badge
+2026-12-21 17:12:08 ✓ [PASS] Test passed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-21 17:12:09 ✓ [PASS] Test passed: TC_INV_12 — Open product details page Steps: Click a product name
+2026-12-21 17:56:17 ✓ [PASS] Test passed: TC_CART_01 — Cart badge reflects number of added items @smoke
+2026-12-21 17:57:43 ✓ [PASS] Test passed: TC_CART_01 — Cart badge reflects number of added items @smoke
+2026-12-21 18:25:08 ✗ [FAIL] Test failed: TC_CART_02 — Added items appear in the cart
+2026-12-21 18:25:54 ✗ [FAIL] Test failed: TC_CART_02 — Added items appear in the cart
+2026-12-21 18:26:20 ✓ [PASS] Test passed: TC_CART_02 — Added items appear in the cart
+2026-12-21 18:31:29 ✗ [FAIL] Test failed: TC_CART_02 — Added items appear in the cart
+2026-12-21 18:31:48 ✗ [FAIL] Test failed: TC_CART_02 — Added items appear in the cart
+2026-12-21 18:32:37 ✗ [FAIL] Test failed: TC_CART_02 — Added items appear in the cart
+2026-12-21 18:38:55 ✗ [FAIL] Test failed: TC_CART_02 — Added items appear in the cart
+2026-12-21 18:39:46 ✗ [FAIL] Test failed: TC_CART_02 — Added items appear in the cart
+2026-12-21 18:40:53 ✓ [PASS] Test passed: TC_CART_02 — Added items appear in the cart
+2026-12-21 18:45:47 ✗ [FAIL] Test failed: TC_CART_03 — Cart page title is correct
+2026-12-21 18:50:10 ✗ [FAIL] Test failed: TC_CART_03 — Cart page title is correct
+2026-12-21 18:50:38 ✓ [PASS] Test passed: TC_CART_03 — Cart page title is correct
+2026-12-21 18:57:39 ✗ [FAIL] Test failed: TC_CART_04 — Remove item from the cart page 
+2026-12-21 18:59:13 ✗ [FAIL] Test failed: TC_CART_04 — Remove item from the cart page 
+2026-12-21 18:59:58 ✗ [FAIL] Test failed: TC_CART_04 — Remove item from the cart page 
+2026-12-21 19:00:44 ✗ [FAIL] Test failed: TC_CART_04 — Remove item from the cart page 
+2026-12-21 22:38:55 ✗ [FAIL] Test failed: TC_CART_04 — Remove item from the cart page 
+2026-12-21 22:40:27 ✓ [PASS] Test passed: TC_CART_04 — Remove item from the cart page 
+2026-12-21 23:01:41 ✗ [FAIL] Test failed: TC_CART_05 — Product price is correct in cart
+2026-12-21 23:02:57 ✗ [FAIL] Test failed: TC_CART_05 — Product price is correct in cart
+2026-12-21 23:03:43 ✗ [FAIL] Test failed: TC_CART_05 — Product price is correct in cart
+2026-12-21 23:13:03 ✗ [FAIL] Test failed: TC_CART_05 — Product price is correct in cart
+2026-12-21 23:13:53 ✗ [FAIL] Test failed: TC_CART_05 — Product price is correct in cart
+2026-12-21 23:17:05 ✗ [FAIL] Test failed: TC_CART_05 — Product price is correct in cart
+2026-12-21 23:17:50 ✗ [FAIL] Test failed: TC_CART_05 — Product price is correct in cart
+2026-12-21 23:20:44 ✓ [PASS] Test passed: TC_CART_05 — Product price is correct in cart
+2026-12-21 23:26:52 ✗ [FAIL] Test failed: TC_CART_06 — Continue shopping returns to inventory
+2026-12-21 23:29:36 ✓ [PASS] Test passed: TC_CART_06 — Continue shopping returns to inventory
+2026-12-21 23:33:39 ✓ [PASS] Test passed: TC_CART_07 — Items persist after continue shopping
+2026-12-21 23:40:38 ✗ [FAIL] Test failed: TC_CART_08 — Checkout button navigates to checkout step one
+2026-12-21 23:43:10 ✓ [PASS] Test passed: TC_CART_08 — Checkout button navigates to checkout step one
+2026-12-21 23:44:10 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 23:44:15 ✓ [PASS] Test passed: TC_CART_02 — Added items appear in the cart
+2026-12-21 23:44:16 ✓ [PASS] Test passed: TC_CART_04 — Remove item from the cart page 
+2026-12-21 23:44:17 ✓ [PASS] Test passed: TC_CART_05 — Product price is correct in cart
+2026-12-21 23:44:17 ✓ [PASS] Test passed: TC_CART_06 — Continue shopping returns to inventory
+2026-12-21 23:44:17 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 23:44:17 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 23:44:18 ✓ [PASS] Test passed: TC_CART_03 — Cart page title is correct
+2026-12-21 23:44:18 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 23:44:19 ✓ [PASS] Test passed: TC_CART_07 — Items persist after continue shopping
+2026-12-21 23:44:20 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 23:44:20 ✓ [PASS] Test passed: TC_CART_08 — Checkout button navigates to checkout step one
+2026-12-21 23:44:20 ✓ [PASS] Test passed: Invalid user lockedOut can log in
+2026-12-21 23:44:21 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 23:44:23 ✓ [PASS] Test passed: Invalid user emptyusername can log in
+2026-12-21 23:44:23 ✓ [PASS] Test passed: TC_CART_01 — Cart badge reflects number of added items @smoke
+2026-12-21 23:44:23 ✓ [PASS] Test passed: TC_INV_01- Verify product count on inventory page @smoke
+2026-12-21 23:44:23 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-21 23:44:26 ✓ [PASS] Test passed: Invalid user invaliduser can log in
+2026-12-21 23:44:27 ✓ [PASS] Test passed: TC_INV_03 — All expected product names are present Steps
+2026-12-21 23:44:27 ✓ [PASS] Test passed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-21 23:44:28 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-21 23:44:29 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-21 23:44:29 ✓ [PASS] Test passed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-21 23:44:30 ✓ [PASS] Test passed: TC_INV_05 — Sort by Name (Z → A) 
+2026-12-21 23:44:31 ✓ [PASS] Test passed: TC_INV_06 — Sort by Price (low → high)
+2026-12-21 23:44:32 ✓ [PASS] Test passed: TC_INV_07 — Sort by Price (high → low)
+2026-12-21 23:44:32 ✓ [PASS] Test passed: TC_INV_08 — Add single product updates cart badge @smoke
+2026-12-21 23:44:37 ✓ [PASS] Test passed: Sauce Demo login with POM
+2026-12-21 23:44:38 ✓ [PASS] Test passed: Sauce Demo login with locator
+2026-12-21 23:44:39 ✓ [PASS] Test passed: TC_INV_09 — Add multiple products updates cart badge
+2026-12-21 23:44:39 ✓ [PASS] Test passed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-21 23:44:41 ✓ [PASS] Test passed: Sauce Demo login with Fixture
+2026-12-21 23:44:45 ✓ [PASS] Test passed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-21 23:44:47 ✓ [PASS] Test passed: TC_INV_12 — Open product details page Steps: Click a product name
+2026-12-22 12:26:50 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:26:51 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:27:08 ✓ [PASS] Test passed: TC_INV_12 — Open product details page Steps: Click a product name
+2026-12-22 12:28:02 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:28:02 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:28:09 ✗ [FAIL] Test failed: TC_INV_12 — Open product details page Steps: Click a product name
+2026-12-22 12:28:32 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:28:33 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:28:39 ✗ [FAIL] Test failed: TC_INV_12 — Open product details page Steps: Click a product name

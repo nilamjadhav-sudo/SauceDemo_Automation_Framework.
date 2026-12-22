@@ -1,0 +1,309 @@
+{
+  "uuid": "36e6fe64-f981-4da3-b246-b49d671f83a6",
+  "name": "Login with JSON data",
+  "historyId": "bf41fb8f32d06b680bce9f4536a583c3:5bd835b0d6b1d4ada3b9f0db936e82c8",
+  "status": "failed",
+  "statusDetails": {
+    "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: locator('[data-test=\"error\"]')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" locator('[data-test=\"error\"]') with timeout 5000ms\n  - waiting for locator('[data-test=\"error\"]')\n",
+    "trace": "  21 |     else {\n  22 |         const errormessage = page.locator('[data-test=\"error\"]');\n> 23 |         await expect(errormessage).toBeVisible();\n     |                                    ^\n  24 |         await expect(errormessage).toHaveText(MESSAGES.WRONG_USERNAME_PASSWORD);\n  25 |\n  26 |     }\n\nError: expect(locator).toBeVisible() failed\n\nLocator: locator('[data-test=\"error\"]')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" locator('[data-test=\"error\"]') with timeout 5000ms\n  - waiting for locator('[data-test=\"error\"]')\n\n    at C:\\Users\\jadha\\Automation Testing Framework 5th sept\\tests\\Login_Param_JSONData.spec.js:23:36"
+  },
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Launch browser",
+              "start": 1797528841899,
+              "uuid": "64f898d9-d7f9-448e-8251-c75387c11647",
+              "stop": 1797528843791
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"browser\"",
+          "start": 1797528841898,
+          "uuid": "44807d48-3128-4e4d-92b5-3a422b1c7351",
+          "stop": 1797528843792
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create context",
+              "start": 1797528843795,
+              "uuid": "fb7a91f8-f180-4e7f-afff-3ec48d42eb30",
+              "stop": 1797528843814
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"context\"",
+          "start": 1797528843793,
+          "uuid": "7544d7ad-b797-4a0b-99f0-151a6cbb059a",
+          "stop": 1797528843827
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create page",
+              "start": 1797528843828,
+              "uuid": "125706de-fc63-4956-af91-44246ee73828",
+              "stop": 1797528844283
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"page\"",
+          "start": 1797528843827,
+          "uuid": "c03147d1-b3c8-41de-8513-0f4247233312",
+          "stop": 1797528844283
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1797528841895,
+      "uuid": "118baa34-83a3-4aad-8328-a6f8e560a6f7",
+      "stop": 1797528844283
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1797528844291,
+      "name": "Navigate",
+      "uuid": "d16214e0-87af-4b94-9fae-86f4ae5c4c16",
+      "stop": 1797528844591
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1797528844600,
+      "name": "Fill \"standard_user\"",
+      "uuid": "e4d613bc-450c-4fa5-b9f0-d5817d73b7e5",
+      "stop": 1797528844643
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1797528844645,
+      "name": "Fill \"secret_sauce\"",
+      "uuid": "ee97eaa1-5f22-4047-9351-59f7568e7cc4",
+      "stop": 1797528844685
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1797528844686,
+      "name": "Click",
+      "uuid": "011350f9-5434-45ac-b6bd-3896a9ed82cc",
+      "stop": 1797528844813
+    },
+    {
+      "status": "failed",
+      "statusDetails": {
+        "message": "Error: expect(locator).toBeVisible() failed\n\nLocator: locator('[data-test=\"error\"]')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" locator('[data-test=\"error\"]') with timeout 5000ms\n  - waiting for locator('[data-test=\"error\"]')\n",
+        "trace": "  21 |     else {\n  22 |         const errormessage = page.locator('[data-test=\"error\"]');\n> 23 |         await expect(errormessage).toBeVisible();\n     |                                    ^\n  24 |         await expect(errormessage).toHaveText(MESSAGES.WRONG_USERNAME_PASSWORD);\n  25 |\n  26 |     }\n\nError: expect(locator).toBeVisible() failed\n\nLocator: locator('[data-test=\"error\"]')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" locator('[data-test=\"error\"]') with timeout 5000ms\n  - waiting for locator('[data-test=\"error\"]')\n\n    at C:\\Users\\jadha\\Automation Testing Framework 5th sept\\tests\\Login_Param_JSONData.spec.js:23:36"
+      },
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1797528844829,
+      "name": "Expect \"toBeVisible\"",
+      "uuid": "7dbbb158-c811-41f7-9868-ba383557ac3c",
+      "stop": 1797528849924
+    },
+    {
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [
+        {
+          "name": "screenshot",
+          "source": "8e4caf11-c2b5-4b72-bdba-29ab7ed32ad1-attachment.png",
+          "type": "image/png"
+        }
+      ],
+      "parameters": [],
+      "start": 1797528850949,
+      "name": "screenshot",
+      "stop": 1797528850949
+    },
+    {
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [
+        {
+          "name": "video",
+          "source": "4d19f2c0-c442-440a-992a-b4ea7b2168cd-attachment.webm",
+          "type": "video/webm"
+        }
+      ],
+      "parameters": [],
+      "start": 1797528850959,
+      "name": "video",
+      "stop": 1797528850959
+    },
+    {
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [
+        {
+          "name": "error-context",
+          "source": "2484b3b2-2850-47d0-8fab-da9f82ca8722-attachment.md",
+          "type": "text/markdown"
+        }
+      ],
+      "parameters": [],
+      "start": 1797528850976,
+      "name": "error-context",
+      "stop": 1797528850976
+    },
+    {
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [
+        {
+          "name": "trace",
+          "source": "37e64bf9-347e-4cba-8f3e-e29485f2f81f-attachment.zip",
+          "type": "application/vnd.allure.playwright-trace"
+        }
+      ],
+      "parameters": [],
+      "start": 1797528850987,
+      "name": "trace",
+      "stop": 1797528850987
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"page\"",
+          "start": 1797528850027,
+          "uuid": "0e1e7f29-a875-4db3-a670-29576f553ff5",
+          "stop": 1797528850029
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Close context",
+              "start": 1797528850106,
+              "uuid": "fbe1bb7c-e6ca-41e1-b0f9-c2e2b64fc097",
+              "stop": 1797528850328
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"context\"",
+          "start": 1797528850029,
+          "uuid": "d5033cd4-f985-482b-ab34-ad49f6a41ec8",
+          "stop": 1797528850335
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1797528849926,
+      "uuid": "dea196ef-75f0-4121-a82a-856f5bfbcfa2",
+      "stop": 1797528850386
+    }
+  ],
+  "attachments": [],
+  "parameters": [{ "name": "Project", "value": "chromium" }],
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    {
+      "name": "package",
+      "value": "automation-testing-framework-5th-sept.Login_Param_JSONData.spec.js"
+    },
+    {
+      "name": "_fallbackTestCaseId",
+      "value": "e00b09755a2ccbed1ee9da49ca28d3d5"
+    },
+    {
+      "name": "titlePath",
+      "value": " > chromium > Login_Param_JSONData.spec.js"
+    },
+    { "name": "host", "value": "Rahul" },
+    { "name": "thread", "value": "pid-27076-worker-0" },
+    { "name": "parentSuite", "value": "chromium" },
+    { "name": "suite", "value": "Login_Param_JSONData.spec.js" }
+  ],
+  "links": [],
+  "start": 1797528841878,
+  "testCaseId": "bf41fb8f32d06b680bce9f4536a583c3",
+  "fullName": "Login_Param_JSONData.spec.js › Login with JSON data",
+  "titlePath": [
+    "automation-testing-framework-5th-sept",
+    "Login_Param_JSONData.spec.js"
+  ],
+  "stop": 1797528848419
+}

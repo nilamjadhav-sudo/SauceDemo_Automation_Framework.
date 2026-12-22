@@ -1,0 +1,3 @@
+Adding product: Sauce Labs Backpack
+Adding product: Sauce Labs Bike Light
+Expected product names are: Sauce Labs Backpack

@@ -1,0 +1,1 @@
+Product added succesufully and validate cart count

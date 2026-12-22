@@ -1,0 +1,227 @@
+{
+  "uuid": "711bf5ae-740d-4836-b77b-c067306af091",
+  "name": "Valid user standard can log in",
+  "historyId": "bf596c8bfdf8e1c738d07acb90d9e671:5bd835b0d6b1d4ada3b9f0db936e82c8",
+  "status": "passed",
+  "statusDetails": {},
+  "stage": "finished",
+  "steps": [
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Launch browser",
+              "start": 1797530755551,
+              "uuid": "76302adc-2b67-430a-8c26-429eaf217118",
+              "stop": 1797530755972
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"browser\"",
+          "start": 1797530755550,
+          "uuid": "3acf0f46-00f0-4db5-b414-a07d446f244d",
+          "stop": 1797530755972
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create context",
+              "start": 1797530755975,
+              "uuid": "480cd16f-3d3f-47ed-b042-4cc1828bb453",
+              "stop": 1797530755987
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"context\"",
+          "start": 1797530755973,
+          "uuid": "6dc57603-b98c-4821-ae43-9e213eb4c7b9",
+          "stop": 1797530755996
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Create page",
+              "start": 1797530755998,
+              "uuid": "7fac4ffb-0e85-4b14-9c5a-ee64816deacd",
+              "stop": 1797530756914
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"page\"",
+          "start": 1797530755997,
+          "uuid": "78c30d5d-2a68-447e-a345-333e4d1f4648",
+          "stop": 1797530756914
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "Before Hooks",
+      "start": 1797530755547,
+      "uuid": "1d488e27-244e-4fdc-bdc7-c771bcb9324f",
+      "stop": 1797530756914
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1797530756921,
+      "name": "Navigate",
+      "uuid": "dfdc48cc-0f46-4e53-ade6-c29d1e62f2f9",
+      "stop": 1797530760613
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1797530760641,
+      "name": "Fill \"standard_user\"",
+      "uuid": "dae20f81-5691-40dd-9d4d-61390975436d",
+      "stop": 1797530760790
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1797530760798,
+      "name": "Fill \"secret_sauce\"",
+      "uuid": "fd7e5242-0798-4416-9a9a-1734f5a8ef4a",
+      "stop": 1797530760844
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [],
+      "attachments": [],
+      "parameters": [],
+      "start": 1797530760849,
+      "name": "Click",
+      "uuid": "f1c7553a-c697-4aeb-a3f3-ebefe4315a1a",
+      "stop": 1797530761011
+    },
+    {
+      "status": "passed",
+      "statusDetails": {},
+      "stage": "finished",
+      "steps": [
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"page\"",
+          "start": 1797530761018,
+          "uuid": "3c96f1f3-324a-48e7-a9f4-15350d8f6a6a",
+          "stop": 1797530761019
+        },
+        {
+          "status": "passed",
+          "statusDetails": {},
+          "stage": "finished",
+          "steps": [
+            {
+              "status": "passed",
+              "statusDetails": {},
+              "stage": "finished",
+              "steps": [],
+              "attachments": [],
+              "parameters": [],
+              "name": "Close context",
+              "start": 1797530762096,
+              "uuid": "e911e81e-7c7f-40b1-8b30-783220a85dfe",
+              "stop": 1797530762502
+            }
+          ],
+          "attachments": [],
+          "parameters": [],
+          "name": "Fixture \"context\"",
+          "start": 1797530761020,
+          "uuid": "e07767f3-4149-4db3-bad1-b9f1c5c1348f",
+          "stop": 1797530762502
+        }
+      ],
+      "attachments": [],
+      "parameters": [],
+      "name": "After Hooks",
+      "start": 1797530761013,
+      "uuid": "e07f62f2-fcc8-471f-8686-07a7f196af44",
+      "stop": 1797530762509
+    }
+  ],
+  "attachments": [],
+  "parameters": [{ "name": "Project", "value": "chromium" }],
+  "labels": [
+    { "name": "language", "value": "javascript" },
+    { "name": "framework", "value": "playwright" },
+    {
+      "name": "package",
+      "value": "automation-testing-framework-5th-sept.Login_Param_JSONData.spec.js"
+    },
+    {
+      "name": "_fallbackTestCaseId",
+      "value": "1c8cce30f5cbb79da4a21424ff8a61ff"
+    },
+    {
+      "name": "titlePath",
+      "value": " > chromium > Login_Param_JSONData.spec.js"
+    },
+    { "name": "host", "value": "Rahul" },
+    { "name": "thread", "value": "pid-12132-worker-0" },
+    { "name": "parentSuite", "value": "chromium" },
+    { "name": "suite", "value": "Login_Param_JSONData.spec.js" }
+  ],
+  "links": [],
+  "start": 1797530755512,
+  "testCaseId": "bf596c8bfdf8e1c738d07acb90d9e671",
+  "fullName": "Login_Param_JSONData.spec.js › Valid user standard can log in",
+  "titlePath": [
+    "automation-testing-framework-5th-sept",
+    "Login_Param_JSONData.spec.js"
+  ],
+  "stop": 1797530762036
+}

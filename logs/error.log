@@ -1,0 +1,80 @@
+2026-12-16 22:24:35 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-16 22:26:27 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-16 22:27:27 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-16 22:28:58 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-16 22:29:25 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-16 22:30:49 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-16 22:37:24 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-16 23:38:48 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-16 23:55:17 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-16 23:57:49 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-16 23:59:59 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 00:04:37 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 00:05:28 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 00:06:25 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 00:07:06 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 00:09:51 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 00:11:19 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 00:12:02 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-17 23:04:10 ✗ [FAIL] Test failed: Login with JSON data
+2026-12-19 16:58:06 ✗ [FAIL] Test failed: Invalid user lockedOut can log in
+2026-12-19 17:15:05 ✗ [FAIL] Test failed: Invalid user emptyusername can log in
+2026-12-20 14:02:19 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-20 14:07:52 ✗ [FAIL] Test failed: sauce Demo Inventory page
+2026-12-20 14:40:14 ✗ [FAIL] Test failed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-20 14:48:40 ✗ [FAIL] Test failed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-20 14:55:29 ✗ [FAIL] Test failed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-20 15:25:29 ✗ [FAIL] Test failed: TC_INV_03 — All expected product names are present Steps
+2026-12-20 15:41:41 ✗ [FAIL] Test failed: TC_INV_03 — All expected product names are present Steps
+2026-12-20 15:44:45 ✗ [FAIL] Test failed: TC_INV_03 — All expected product names are present Steps
+2026-12-20 16:52:50 ✗ [FAIL] Test failed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 16:55:18 ✗ [FAIL] Test failed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 17:34:35 ✗ [FAIL] Test failed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 17:45:59 ✗ [FAIL] Test failed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 17:48:09 ✗ [FAIL] Test failed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 17:49:17 ✗ [FAIL] Test failed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 17:53:01 ✗ [FAIL] Test failed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-20 18:04:58 ✗ [FAIL] Test failed: TC_INV_06 — Sort by Price (low → high)
+2026-12-20 21:55:44 ✗ [FAIL] Test failed: TC_INV_06 — Sort by Price (low → high)
+2026-12-20 22:53:57 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 22:55:15 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 22:56:21 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 22:59:03 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 23:01:30 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 23:06:27 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 23:07:18 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 23:11:28 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 23:13:08 ✗ [FAIL] Test failed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-20 23:28:52 ✗ [FAIL] Test failed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:36:31 ✗ [FAIL] Test failed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:40:30 ✗ [FAIL] Test failed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:47:17 ✗ [FAIL] Test failed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:50:46 ✗ [FAIL] Test failed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:54:50 ✗ [FAIL] Test failed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:55:31 ✗ [FAIL] Test failed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-20 23:56:46 ✗ [FAIL] Test failed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-21 18:25:08 ✗ [FAIL] Test failed: TC_CART_02 — Added items appear in the cart
+2026-12-21 18:25:54 ✗ [FAIL] Test failed: TC_CART_02 — Added items appear in the cart
+2026-12-21 18:31:29 ✗ [FAIL] Test failed: TC_CART_02 — Added items appear in the cart
+2026-12-21 18:31:48 ✗ [FAIL] Test failed: TC_CART_02 — Added items appear in the cart
+2026-12-21 18:32:37 ✗ [FAIL] Test failed: TC_CART_02 — Added items appear in the cart
+2026-12-21 18:38:55 ✗ [FAIL] Test failed: TC_CART_02 — Added items appear in the cart
+2026-12-21 18:39:46 ✗ [FAIL] Test failed: TC_CART_02 — Added items appear in the cart
+2026-12-21 18:45:47 ✗ [FAIL] Test failed: TC_CART_03 — Cart page title is correct
+2026-12-21 18:50:10 ✗ [FAIL] Test failed: TC_CART_03 — Cart page title is correct
+2026-12-21 18:57:39 ✗ [FAIL] Test failed: TC_CART_04 — Remove item from the cart page 
+2026-12-21 18:59:13 ✗ [FAIL] Test failed: TC_CART_04 — Remove item from the cart page 
+2026-12-21 18:59:58 ✗ [FAIL] Test failed: TC_CART_04 — Remove item from the cart page 
+2026-12-21 19:00:44 ✗ [FAIL] Test failed: TC_CART_04 — Remove item from the cart page 
+2026-12-21 22:38:55 ✗ [FAIL] Test failed: TC_CART_04 — Remove item from the cart page 
+2026-12-21 23:01:41 ✗ [FAIL] Test failed: TC_CART_05 — Product price is correct in cart
+2026-12-21 23:02:57 ✗ [FAIL] Test failed: TC_CART_05 — Product price is correct in cart
+2026-12-21 23:03:43 ✗ [FAIL] Test failed: TC_CART_05 — Product price is correct in cart
+2026-12-21 23:13:03 ✗ [FAIL] Test failed: TC_CART_05 — Product price is correct in cart
+2026-12-21 23:13:53 ✗ [FAIL] Test failed: TC_CART_05 — Product price is correct in cart
+2026-12-21 23:17:05 ✗ [FAIL] Test failed: TC_CART_05 — Product price is correct in cart
+2026-12-21 23:17:50 ✗ [FAIL] Test failed: TC_CART_05 — Product price is correct in cart
+2026-12-21 23:26:52 ✗ [FAIL] Test failed: TC_CART_06 — Continue shopping returns to inventory
+2026-12-21 23:40:38 ✗ [FAIL] Test failed: TC_CART_08 — Checkout button navigates to checkout step one
+2026-12-22 12:28:09 ✗ [FAIL] Test failed: TC_INV_12 — Open product details page Steps: Click a product name
+2026-12-22 12:28:39 ✗ [FAIL] Test failed: TC_INV_12 — Open product details page Steps: Click a product name
