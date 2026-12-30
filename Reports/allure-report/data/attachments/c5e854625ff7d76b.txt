@@ -1,0 +1,7 @@
+Item Total is Item total: $49.99
+Item Tax ia: Tax: $4.00
+Total: Total: $53.99
+Price: Item total: $49.99
+Tax: 4
+Total: 53.99
+Expected Subtotal: 53.99

@@ -1,0 +1,7 @@
+Item Total is Item total: $9.99
+Item Tax ia: Tax: $0.80
+Total: Total: $10.79
+Price: Item total: $9.99
+Tax: 0.8
+Total: 10.79
+Expected Subtotal: 10.790000000000001

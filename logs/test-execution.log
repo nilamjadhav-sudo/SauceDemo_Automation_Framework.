@@ -455,3 +455,320 @@
 2026-12-22 12:28:32 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
 2026-12-22 12:28:33 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
 2026-12-22 12:28:39 ✗ [FAIL] Test failed: TC_INV_12 — Open product details page Steps: Click a product name
+2026-12-22 12:45:07 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:45:08 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:45:22 ✓ [PASS] Test passed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-22 12:50:55 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:51:02 ✗ [FAIL] Test failed: TC_CART_02 — Added items appear in the cart
+2026-12-22 12:51:02 ✗ [FAIL] Test failed: TC_CART_05 — Product price is correct in cart
+2026-12-22 12:51:03 ✗ [FAIL] Test failed: TC_CART_04 — Remove item from the cart page 
+2026-12-22 12:51:04 ✗ [FAIL] Test failed: TC_CART_03 — Cart page title is correct
+2026-12-22 12:51:04 ✗ [FAIL] Test failed: TC_CART_06 — Continue shopping returns to inventory
+2026-12-22 12:51:05 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:51:06 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:51:06 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:51:07 ✓ [PASS] Test passed: TC_CART_01 — Cart badge reflects number of added items @smoke
+2026-12-22 12:51:08 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:51:09 ✗ [FAIL] Test failed: TC_CART_07 — Items persist after continue shopping
+2026-12-22 12:51:11 ✓ [PASS] Test passed: Invalid user lockedOut can log in
+2026-12-22 12:51:11 ✓ [PASS] Test passed: Invalid user emptyusername can log in
+2026-12-22 12:51:11 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:51:11 ✗ [FAIL] Test failed: TC_CART_08 — Checkout button navigates to checkout step one
+2026-12-22 12:51:13 ✓ [PASS] Test passed: TC_INV_01- Verify product count on inventory page @smoke
+2026-12-22 12:51:14 ✓ [PASS] Test passed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-22 12:51:14 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:51:15 ✓ [PASS] Test passed: Invalid user invaliduser can log in
+2026-12-22 12:51:17 ✓ [PASS] Test passed: TC_INV_03 — All expected product names are present Steps
+2026-12-22 12:51:17 ✓ [PASS] Test passed: TC_INV_06 — Sort by Price (low → high)
+2026-12-22 12:51:18 ✓ [PASS] Test passed: TC_INV_05 — Sort by Name (Z → A) 
+2026-12-22 12:51:18 ✓ [PASS] Test passed: TC_INV_08 — Add single product updates cart badge @smoke
+2026-12-22 12:51:19 ✓ [PASS] Test passed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-22 12:51:19 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-22 12:51:20 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-22 12:51:23 ✓ [PASS] Test passed: TC_INV_07 — Sort by Price (high → low)
+2026-12-22 12:51:26 ✓ [PASS] Test passed: TC_INV_09 — Add multiple products updates cart badge
+2026-12-22 12:51:26 ✓ [PASS] Test passed: Sauce Demo login with locator
+2026-12-22 12:51:28 ✓ [PASS] Test passed: Sauce Demo login with POM
+2026-12-22 12:51:29 ✓ [PASS] Test passed: Sauce Demo login with Fixture
+2026-12-22 12:51:30 ✓ [PASS] Test passed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-22 12:51:36 ✓ [PASS] Test passed: TC_INV_12 — Open product details page Steps: Click a product name
+2026-12-22 12:51:39 ✓ [PASS] Test passed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-22 12:55:39 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:55:45 ✓ [PASS] Test passed: TC_CART_05 — Product price is correct in cart
+2026-12-22 12:55:47 ✓ [PASS] Test passed: TC_CART_02 — Added items appear in the cart
+2026-12-22 12:55:48 ✓ [PASS] Test passed: TC_CART_03 — Cart page title is correct
+2026-12-22 12:55:48 ✓ [PASS] Test passed: TC_CART_04 — Remove item from the cart page 
+2026-12-22 12:55:48 ✓ [PASS] Test passed: TC_CART_06 — Continue shopping returns to inventory
+2026-12-22 12:55:48 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:55:48 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:55:48 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:55:50 ✓ [PASS] Test passed: TC_CART_08 — Checkout button navigates to checkout step one
+2026-12-22 12:55:50 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:55:50 ✓ [PASS] Test passed: TC_CART_07 — Items persist after continue shopping
+2026-12-22 12:55:51 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:55:51 ✓ [PASS] Test passed: TC_CART_01 — Cart badge reflects number of added items @smoke
+2026-12-22 12:55:52 ✓ [PASS] Test passed: Invalid user lockedOut can log in
+2026-12-22 12:55:52 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 12:55:55 ✓ [PASS] Test passed: Invalid user emptyusername can log in
+2026-12-22 12:55:55 ✓ [PASS] Test passed: Invalid user invaliduser can log in
+2026-12-22 12:55:56 ✓ [PASS] Test passed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-22 12:55:56 ✓ [PASS] Test passed: TC_INV_01- Verify product count on inventory page @smoke
+2026-12-22 12:55:58 ✓ [PASS] Test passed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-22 12:55:58 ✓ [PASS] Test passed: TC_INV_03 — All expected product names are present Steps
+2026-12-22 12:55:59 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-22 12:55:59 ✓ [PASS] Test passed: TC_INV_05 — Sort by Name (Z → A) 
+2026-12-22 12:56:00 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-22 12:56:01 ✓ [PASS] Test passed: TC_INV_08 — Add single product updates cart badge @smoke
+2026-12-22 12:56:02 ✓ [PASS] Test passed: TC_INV_07 — Sort by Price (high → low)
+2026-12-22 12:56:03 ✓ [PASS] Test passed: TC_INV_06 — Sort by Price (low → high)
+2026-12-22 12:56:09 ✓ [PASS] Test passed: Sauce Demo login with locator
+2026-12-22 12:56:09 ✓ [PASS] Test passed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-22 12:56:09 ✓ [PASS] Test passed: TC_INV_09 — Add multiple products updates cart badge
+2026-12-22 12:56:11 ✓ [PASS] Test passed: Sauce Demo login with Fixture
+2026-12-22 12:56:11 ✓ [PASS] Test passed: Sauce Demo login with POM
+2026-12-22 12:56:14 ✓ [PASS] Test passed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-22 12:56:17 ✓ [PASS] Test passed: TC_INV_12 — Open product details page Steps: Click a product name
+2026-12-22 13:06:41 ✓ [PASS] Test passed: TC_CHECKOUT_01 — Complete order with valid customer info @smoke
+2026-12-22 13:18:38 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:22:57 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:23:30 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:28:14 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:30:09 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:32:23 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:36:05 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:36:43 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:37:08 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:37:35 ✓ [PASS] Test passed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:47:37 ✓ [PASS] Test passed: TC_CHECKOUT_CANCEL_03 — Cancel on info step returns to cart
+2026-12-22 13:48:37 ✗ [FAIL] Test failed: TC_CHECKOUT_CANCEL_03 — Cancel on info step returns to cart
+2026-12-22 13:48:54 ✗ [FAIL] Test failed: TC_CHECKOUT_CANCEL_03 — Cancel on info step returns to cart
+2026-12-22 13:49:28 ✗ [FAIL] Test failed: TC_CHECKOUT_CANCEL_03 — Cancel on info step returns to cart
+2026-12-22 13:50:31 ✗ [FAIL] Test failed: TC_CHECKOUT_CANCEL_03 — Cancel on info step returns to cart
+2026-12-22 13:52:07 ✓ [PASS] Test passed: TC_CHECKOUT_CANCEL_03 — Cancel on info step returns to cart
+2026-12-22 13:52:14 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 13:52:22 ✓ [PASS] Test passed: TC_CHECKOUT_CANCEL_03 — Cancel on info step returns to cart
+2026-12-22 13:52:58 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 13:53:05 ✓ [PASS] Test passed: TC_CART_05 — Product price is correct in cart
+2026-12-22 13:53:05 ✓ [PASS] Test passed: TC_CART_06 — Continue shopping returns to inventory
+2026-12-22 13:53:06 ✓ [PASS] Test passed: TC_CART_03 — Cart page title is correct
+2026-12-22 13:53:07 ✓ [PASS] Test passed: TC_CART_04 — Remove item from the cart page 
+2026-12-22 13:53:07 ✓ [PASS] Test passed: TC_CART_02 — Added items appear in the cart
+2026-12-22 13:53:10 ✓ [PASS] Test passed: TC_CART_08 — Checkout button navigates to checkout step one
+2026-12-22 13:53:10 ✓ [PASS] Test passed: TC_CART_07 — Items persist after continue shopping
+2026-12-22 13:53:10 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 13:53:10 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 13:53:11 ✓ [PASS] Test passed: TC_CART_01 — Cart badge reflects number of added items @smoke
+2026-12-22 13:53:11 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 13:53:16 ✓ [PASS] Test passed: TC_CHECKOUT_01 — Complete order with valid customer info @smoke
+2026-12-22 13:53:16 ✓ [PASS] Test passed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:53:16 ✓ [PASS] Test passed: Invalid user lockedOut can log in
+2026-12-22 13:53:16 ✓ [PASS] Test passed: TC_CHECKOUT_CANCEL_03 — Cancel on info step returns to cart
+2026-12-22 13:53:16 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 13:53:16 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 13:53:17 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-22 13:53:20 ✓ [PASS] Test passed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-22 13:53:21 ✓ [PASS] Test passed: TC_INV_01- Verify product count on inventory page @smoke
+2026-12-22 13:53:23 ✓ [PASS] Test passed: Invalid user emptyusername can log in
+2026-12-22 13:53:23 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-22 13:53:24 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-22 13:53:25 ✓ [PASS] Test passed: Invalid user invaliduser can log in
+2026-12-22 13:53:25 ✓ [PASS] Test passed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-22 13:53:26 ✓ [PASS] Test passed: TC_INV_07 — Sort by Price (high → low)
+2026-12-22 13:53:27 ✓ [PASS] Test passed: TC_INV_05 — Sort by Name (Z → A) 
+2026-12-22 13:53:28 ✓ [PASS] Test passed: TC_INV_06 — Sort by Price (low → high)
+2026-12-22 13:53:28 ✓ [PASS] Test passed: TC_INV_03 — All expected product names are present Steps
+2026-12-22 13:53:29 ✓ [PASS] Test passed: TC_INV_08 — Add single product updates cart badge @smoke
+2026-12-22 13:53:33 ✓ [PASS] Test passed: Sauce Demo login with locator
+2026-12-22 13:53:34 ✓ [PASS] Test passed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-22 13:53:35 ✓ [PASS] Test passed: TC_INV_09 — Add multiple products updates cart badge
+2026-12-22 13:53:35 ✓ [PASS] Test passed: Sauce Demo login with POM
+2026-12-22 13:53:36 ✓ [PASS] Test passed: Sauce Demo login with Fixture
+2026-12-22 13:53:43 ✓ [PASS] Test passed: TC_INV_12 — Open product details page Steps: Click a product name
+2026-12-22 13:53:43 ✓ [PASS] Test passed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-22 23:47:12 ✓ [PASS] Test passed: TC_CHECKOUT_BACKHOME_04— Back Home after order returns to inventory
+2026-12-23 00:04:04 ✓ [PASS] Test passed: TC_CHECKOUT_BACKHOME_04
+2026-12-23 00:18:23 ✓ [PASS] Test passed: TC_CHECKOUT_BACKHOME_04
+2026-12-23 00:18:24 ✗ [FAIL] Test failed: TC_CHECKOUT_RANDOM_06
+2026-12-23 00:19:37 ✗ [FAIL] Test failed: TC_CHECKOUT_RANDOM_06
+2026-12-23 00:21:51 ✓ [PASS] Test passed: TC_CHECKOUT_RANDOM_06
+2026-12-23 00:31:44 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-23 00:31:47 ✓ [PASS] Test passed: TC_CHECKOUT_RANDOM_06
+2026-12-23 00:32:46 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-23 00:32:53 ✓ [PASS] Test passed: TC_CART_02 — Added items appear in the cart
+2026-12-23 00:32:55 ✓ [PASS] Test passed: TC_CART_03 — Cart page title is correct
+2026-12-23 00:32:56 ✓ [PASS] Test passed: TC_CART_05 — Product price is correct in cart
+2026-12-23 00:32:56 ✓ [PASS] Test passed: TC_CART_06 — Continue shopping returns to inventory
+2026-12-23 00:32:57 ✓ [PASS] Test passed: TC_CART_07 — Items persist after continue shopping
+2026-12-23 00:32:57 ✓ [PASS] Test passed: TC_CART_04 — Remove item from the cart page 
+2026-12-23 00:32:58 ✓ [PASS] Test passed: TC_CART_08 — Checkout button navigates to checkout step one
+2026-12-23 00:32:59 ✓ [PASS] Test passed: TC_CART_01 — Cart badge reflects number of added items @smoke
+2026-12-23 00:33:00 ✓ [PASS] Test passed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-23 00:33:01 ✓ [PASS] Test passed: TC_CHECKOUT_BACKHOME_04
+2026-12-23 00:33:01 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-23 00:33:01 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-23 00:33:03 ✓ [PASS] Test passed: TC_CHECKOUT_CANCEL_03 — Cancel on info step returns to cart
+2026-12-23 00:33:03 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-23 00:33:05 ✓ [PASS] Test passed: TC_CHECKOUT_01 — Complete order with valid customer info @smoke
+2026-12-23 00:33:06 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-23 00:33:07 ✓ [PASS] Test passed: Invalid user lockedOut can log in
+2026-12-23 00:33:08 ✗ [FAIL] Test failed: TC_CHECKOUT_CONFIRM_TEXT_05
+2026-12-23 00:33:08 ✓ [PASS] Test passed: TC_CHECKOUT_RANDOM_06
+2026-12-23 00:33:08 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-23 00:33:09 ✓ [PASS] Test passed: Invalid user emptyusername can log in
+2026-12-23 00:33:09 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-23 00:33:10 ✓ [PASS] Test passed: Invalid user invaliduser can log in
+2026-12-23 00:33:11 ✓ [PASS] Test passed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-23 00:33:12 ✓ [PASS] Test passed: TC_INV_03 — All expected product names are present Steps
+2026-12-23 00:33:13 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-23 00:33:14 ✓ [PASS] Test passed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-23 00:33:14 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-23 00:33:15 ✓ [PASS] Test passed: TC_INV_06 — Sort by Price (low → high)
+2026-12-23 00:33:15 ✓ [PASS] Test passed: TC_INV_01- Verify product count on inventory page @smoke
+2026-12-23 00:33:17 ✓ [PASS] Test passed: TC_INV_07 — Sort by Price (high → low)
+2026-12-23 00:33:17 ✓ [PASS] Test passed: TC_INV_08 — Add single product updates cart badge @smoke
+2026-12-23 00:33:17 ✓ [PASS] Test passed: TC_INV_05 — Sort by Name (Z → A) 
+2026-12-23 00:33:25 ✓ [PASS] Test passed: TC_INV_09 — Add multiple products updates cart badge
+2026-12-23 00:33:25 ✓ [PASS] Test passed: Sauce Demo login with locator
+2026-12-23 00:33:25 ✓ [PASS] Test passed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-23 00:33:26 ✓ [PASS] Test passed: Sauce Demo login with POM
+2026-12-23 00:33:32 ✓ [PASS] Test passed: Sauce Demo login with Fixture
+2026-12-23 00:33:33 ✓ [PASS] Test passed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-23 00:33:36 ✓ [PASS] Test passed: TC_INV_12 — Open product details page Steps: Click a product name
+2026-12-23 00:35:46 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-23 00:35:51 ✓ [PASS] Test passed: TC_CART_04 — Remove item from the cart page 
+2026-12-23 00:35:51 ✓ [PASS] Test passed: TC_CART_03 — Cart page title is correct
+2026-12-23 00:35:53 ✓ [PASS] Test passed: TC_CART_05 — Product price is correct in cart
+2026-12-23 00:35:53 ✓ [PASS] Test passed: TC_CART_06 — Continue shopping returns to inventory
+2026-12-23 00:35:53 ✓ [PASS] Test passed: TC_CART_02 — Added items appear in the cart
+2026-12-23 00:35:55 ✓ [PASS] Test passed: TC_CART_08 — Checkout button navigates to checkout step one
+2026-12-23 00:35:55 ✓ [PASS] Test passed: TC_CART_07 — Items persist after continue shopping
+2026-12-23 00:35:56 ✓ [PASS] Test passed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-23 00:35:58 ✓ [PASS] Test passed: TC_CHECKOUT_01 — Complete order with valid customer info @smoke
+2026-12-23 00:35:58 ✓ [PASS] Test passed: TC_CHECKOUT_CANCEL_03 — Cancel on info step returns to cart
+2026-12-23 00:35:58 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-23 00:35:59 ✓ [PASS] Test passed: TC_CHECKOUT_RANDOM_06
+2026-12-23 00:35:59 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-23 00:36:00 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-23 00:36:00 ✓ [PASS] Test passed: TC_CHECKOUT_BACKHOME_04
+2026-12-23 00:36:00 ✓ [PASS] Test passed: TC_CHECKOUT_CONFIRM_TEXT_05
+2026-12-23 00:36:00 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-23 00:36:01 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-23 00:36:01 ✓ [PASS] Test passed: TC_CART_01 — Cart badge reflects number of added items @smoke
+2026-12-23 00:36:02 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-23 00:36:03 ✓ [PASS] Test passed: Invalid user invaliduser can log in
+2026-12-23 00:36:04 ✓ [PASS] Test passed: Invalid user lockedOut can log in
+2026-12-23 00:36:05 ✓ [PASS] Test passed: Invalid user emptyusername can log in
+2026-12-23 00:36:06 ✓ [PASS] Test passed: TC_INV_01- Verify product count on inventory page @smoke
+2026-12-23 00:36:09 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-23 00:36:10 ✓ [PASS] Test passed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-23 00:36:10 ✓ [PASS] Test passed: TC_INV_05 — Sort by Name (Z → A) 
+2026-12-23 00:36:11 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-23 00:36:11 ✓ [PASS] Test passed: TC_INV_03 — All expected product names are present Steps
+2026-12-23 00:36:13 ✓ [PASS] Test passed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-23 00:36:14 ✓ [PASS] Test passed: TC_INV_06 — Sort by Price (low → high)
+2026-12-23 00:36:15 ✓ [PASS] Test passed: TC_INV_08 — Add single product updates cart badge @smoke
+2026-12-23 00:36:15 ✓ [PASS] Test passed: TC_INV_07 — Sort by Price (high → low)
+2026-12-23 00:36:19 ✓ [PASS] Test passed: Sauce Demo login with locator
+2026-12-23 00:36:20 ✓ [PASS] Test passed: Sauce Demo login with POM
+2026-12-23 00:36:22 ✓ [PASS] Test passed: Sauce Demo login with Fixture
+2026-12-23 00:36:24 ✓ [PASS] Test passed: TC_INV_09 — Add multiple products updates cart badge
+2026-12-23 00:36:24 ✓ [PASS] Test passed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-23 00:36:29 ✓ [PASS] Test passed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-23 00:36:30 ✓ [PASS] Test passed: TC_INV_12 — Open product details page Steps: Click a product name
+2026-12-23 20:29:40 ✗ [FAIL] Test failed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-23 20:32:11 ✗ [FAIL] Test failed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-23 23:08:40 ✗ [FAIL] Test failed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-23 23:10:20 ✗ [FAIL] Test failed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-23 23:12:22 ✗ [FAIL] Test failed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-23 23:15:23 ✗ [FAIL] Test failed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-23 23:18:26 ✓ [PASS] Test passed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-23 23:25:52 ✓ [PASS] Test passed: TC_E2E_02 — Remove an item mid-journey and check out the rest
+2026-12-24 16:26:54 ✓ [PASS] Test passed: TC_E2E_03 — Reset app state mid-journey, then complete a fresh purchase
+2026-12-24 16:33:12 ✓ [PASS] Test passed: TC_E2E_04 — Two separate purchases in a single session
+2026-12-24 22:35:28 ✓ [PASS] Test passed: TC_E2E_03 — Reset app state mid-journey, then complete a fresh purchase
+2026-12-24 22:35:29 ✓ [PASS] Test passed: TC_E2E_02 — Remove an item mid-journey and check out the rest
+2026-12-24 22:35:35 ✓ [PASS] Test passed: TC_E2E_0 — Two separate purchases in a single session
+2026-12-24 22:35:36 ✓ [PASS] Test passed: TC_E2E_1 — Two separate purchases in a single session
+2026-12-24 22:35:36 ✗ [FAIL] Test failed: TC_E2E_2 — Two separate purchases in a single session
+2026-12-24 22:35:37 ✓ [PASS] Test passed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-24 22:38:17 ✓ [PASS] Test passed: TC_E2E_02 — Remove an item mid-journey and check out the rest
+2026-12-24 22:38:18 ✓ [PASS] Test passed: TC_E2E_03 — Reset app state mid-journey, then complete a fresh purchase
+2026-12-24 22:38:21 ✓ [PASS] Test passed: TC_E2E_1 — Two separate purchases in a single session
+2026-12-24 22:38:22 ✓ [PASS] Test passed: TC_E2E_2 — Two separate purchases in a single session
+2026-12-24 22:38:23 ✓ [PASS] Test passed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-24 22:39:33 ✓ [PASS] Test passed: TC_E2E_02 — Remove an item mid-journey and check out the rest
+2026-12-24 22:39:35 ✓ [PASS] Test passed: TC_E2E_03 — Reset app state mid-journey, then complete a fresh purchase
+2026-12-24 22:39:39 ✓ [PASS] Test passed: TC_E2E_1 — Two separate purchases in a single session
+2026-12-24 22:39:40 ✓ [PASS] Test passed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-24 22:39:42 ✓ [PASS] Test passed: TC_E2E_2 — Two separate purchases in a single session
+2026-12-24 22:40:26 ✓ [PASS] Test passed: TC_E2E_1 — Two separate purchases in a single session
+2026-12-24 22:40:27 ✓ [PASS] Test passed: TC_E2E_2 — Two separate purchases in a single session
+2026-12-24 23:01:53 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:01:54 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:02:02 ✓ [PASS] Test passed: TC_INV_12 - Handle the x.com Window on inventory page 
+2026-12-24 23:11:38 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:11:38 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:11:46 ✓ [PASS] Test passed: TC_INV_14 - Handle the LinkedIN Window on inventory page 
+2026-12-24 23:12:04 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:12:04 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:12:13 ✗ [FAIL] Test failed: TC_INV_15 - Handle the FaceBook Window on inventory page 
+2026-12-24 23:12:44 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:12:45 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:12:55 ✗ [FAIL] Test failed: TC_INV_15 - Handle the FaceBook Window on inventory page 
+2026-12-24 23:13:52 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:13:52 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:13:58 ✓ [PASS] Test passed: TC_INV_15 - Handle the FaceBook Window on inventory page 
+2026-12-24 23:15:12 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:15:13 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:15:19 ✓ [PASS] Test passed: TC_INV_15 - Handle the FaceBook Window on inventory page 
+2026-12-24 23:15:22 ✓ [PASS] Test passed: TC_E2E_1 — Two separate purchases in a single session
+2026-12-24 23:15:23 ✓ [PASS] Test passed: TC_E2E_2 — Two separate purchases in a single session
+2026-12-24 23:15:52 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:15:57 ✓ [PASS] Test passed: TC_CART_03 — Cart page title is correct
+2026-12-24 23:16:00 ✓ [PASS] Test passed: TC_CART_04 — Remove item from the cart page 
+2026-12-24 23:16:01 ✓ [PASS] Test passed: TC_CART_02 — Added items appear in the cart
+2026-12-24 23:16:03 ✓ [PASS] Test passed: TC_CART_05 — Product price is correct in cart
+2026-12-24 23:16:05 ✓ [PASS] Test passed: TC_CART_07 — Items persist after continue shopping
+2026-12-24 23:16:05 ✓ [PASS] Test passed: TC_CART_01 — Cart badge reflects number of added items @smoke
+2026-12-24 23:16:05 ✓ [PASS] Test passed: TC_CHECKOUT_01 — Complete order with valid customer info @smoke
+2026-12-24 23:16:06 ✓ [PASS] Test passed: TC_CART_06 — Continue shopping returns to inventory
+2026-12-24 23:16:06 ✓ [PASS] Test passed: TC_CART_08 — Checkout button navigates to checkout step one
+2026-12-24 23:16:13 ✓ [PASS] Test passed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-24 23:16:13 ✓ [PASS] Test passed: TC_CHECKOUT_BACKHOME_04
+2026-12-24 23:16:14 ✓ [PASS] Test passed: TC_CHECKOUT_CANCEL_03 — Cancel on info step returns to cart
+2026-12-24 23:16:14 ✗ [FAIL] Test failed: TC_CHECKOUT_RANDOM_06
+2026-12-24 23:16:14 ✓ [PASS] Test passed: TC_CHECKOUT_CONFIRM_TEXT_05
+2026-12-24 23:16:15 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:16:17 ✓ [PASS] Test passed: TC_E2E_02 — Remove an item mid-journey and check out the rest
+2026-12-24 23:16:18 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:16:19 ✓ [PASS] Test passed: TC_E2E_03 — Reset app state mid-journey, then complete a fresh purchase
+2026-12-24 23:16:19 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:16:20 ✓ [PASS] Test passed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-24 23:16:20 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:16:20 ✓ [PASS] Test passed: Invalid user lockedOut can log in
+2026-12-24 23:16:24 ✓ [PASS] Test passed: TC_E2E_1 — Two separate purchases in a single session
+2026-12-24 23:16:24 ✓ [PASS] Test passed: Invalid user invaliduser can log in
+2026-12-24 23:16:24 ✓ [PASS] Test passed: Invalid user emptyusername can log in
+2026-12-24 23:16:24 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:16:25 ✓ [PASS] Test passed: Valid user standard can log in
+2026-12-24 23:16:26 ✓ [PASS] Test passed: TC_E2E_2 — Two separate purchases in a single session
+2026-12-24 23:16:26 ✓ [PASS] Test passed: TC_INV_03 — All expected product names are present Steps
+2026-12-24 23:16:27 ℹ [INFO] C:\Users\jadha\Automation Testing Framework 5th sept\Test_Data
+2026-12-24 23:16:28 ✓ [PASS] Test passed: TC_INV_02 — Verify Every product has a name, price and image
+2026-12-24 23:16:29 ✓ [PASS] Test passed: TC_INV_01- Verify product count on inventory page @smoke
+2026-12-24 23:16:29 ✓ [PASS] Test passed: TC_INV_04 — Sort by Name (A → Z) @smoke
+2026-12-24 23:16:29 ✓ [PASS] Test passed: Valid user problem can log in
+2026-12-24 23:16:30 ✓ [PASS] Test passed: TC_INV_06 — Sort by Price (low → high)
+2026-12-24 23:16:31 ✓ [PASS] Test passed: TC_INV_05 — Sort by Name (Z → A) 
+2026-12-24 23:16:33 ✓ [PASS] Test passed: TC_INV_08 — Add single product updates cart badge @smoke
+2026-12-24 23:16:34 ✓ [PASS] Test passed: TC_INV_07 — Sort by Price (high → low)
+2026-12-24 23:16:38 ✓ [PASS] Test passed: TC_INV_09 — Add multiple products updates cart badge
+2026-12-24 23:16:40 ✓ [PASS] Test passed: TC_INV_10 — Remove product from inventory decreases badge
+2026-12-24 23:16:44 ✓ [PASS] Test passed: TC_INV_13 - Handle the x.com Window on inventory page 
+2026-12-24 23:16:44 ✓ [PASS] Test passed: TC_INV_11 — Open product details page Steps: Click a product name
+2026-12-24 23:16:45 ✓ [PASS] Test passed: Sauce Demo login with locator
+2026-12-24 23:16:46 ✓ [PASS] Test passed: TC_INV_12 — Open product details page Steps: Click a product name
+2026-12-24 23:16:46 ✓ [PASS] Test passed: TC_INV_15 - Handle the FaceBook Window on inventory page 
+2026-12-24 23:16:48 ✓ [PASS] Test passed: TC_INV_14 - Handle the LinkedIN Window on inventory page 
+2026-12-24 23:16:48 ✓ [PASS] Test passed: Sauce Demo login with Fixture
+2026-12-24 23:16:49 ✓ [PASS] Test passed: Sauce Demo login with POM

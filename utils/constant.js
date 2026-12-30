@@ -26,6 +26,7 @@ const MESSAGES = {
   FIRSTNAME_REQUIRED: "Error: First Name is required",
   LASTNAME_REQUIRED: "Error: Last Name is required",
   ZIP_REQUIRED: "Error: Postal Code is required",
+  CONFIRM_TEXT: "Your order has been dispatched, and will arrive just as fast as the pony can get there!",
 };
 
 const SUMMARYINFO = {

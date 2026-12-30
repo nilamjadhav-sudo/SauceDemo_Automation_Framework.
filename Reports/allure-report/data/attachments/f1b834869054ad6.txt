@@ -1,0 +1,2 @@
+Popup capture successfully
+Total Windows are: 2

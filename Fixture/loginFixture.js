@@ -3,6 +3,8 @@ import { Login } from "../Pages/SauceDemopages/LoginPage.js";
 import { env } from "../Config/env.config.js";
 import { ROUTES } from "../utils/constant.js";
 import { Inventory } from "../Pages/SauceDemopages/InventoryPage.js";
+import { Cart } from "../Pages/SauceDemopages/CartPage.js";
+import { Checkout } from "../Pages/SauceDemopages/CheckoutPage.js";
 
 const test = base.extend({
   login: async ({ page }, use) => {
@@ -12,6 +14,14 @@ const test = base.extend({
   inventory: async ({ page }, use) => {
     const inventory = new Inventory(page);
     await use(inventory);
+  },
+  cart: async ({ page }, use) => {
+    const cart = new Cart(page);
+    await use(cart);
+  },
+  checkout: async ({ page }, use) => {
+    const checkout = new Checkout(page);
+    await use(checkout);
   },
 
 
