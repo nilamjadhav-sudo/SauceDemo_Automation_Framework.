@@ -57,6 +57,23 @@
                     }
                 }
             }
+            stage('Check Node Environment') {
+    steps {
+        bat '''
+            echo Checking Node Version
+            node -v
+
+            echo Checking NPM Version
+            npm -v
+
+            echo Checking Builtin Module
+            node -p "typeof process.getBuiltinModule"
+
+            echo Checking DOMMatrix
+            node -p "typeof DOMMatrix"
+        '''
+    }
+}
 
             stage('Run Tests') {
                 steps {
