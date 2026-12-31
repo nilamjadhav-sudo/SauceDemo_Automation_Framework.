@@ -50,9 +50,9 @@
                     echo 'Installing Playwright browsers...'
                     script {
                         if (params.BROWSER == 'all') {
-                            sh 'npx playwright install'
+                            bat 'npx playwright install'
                         } else {
-                            sh "npx playwright install ${params.BROWSER}"
+                            bat "npx playwright install ${params.BROWSER}"
                         }
                     }
                 }
@@ -65,7 +65,10 @@
                         echo "Browser: ${params.BROWSER}"
                         echo "Test Suite: ${params.SUITE}"
 
-                        bat 'mkdir -p reports/junit-report reports/allure-results'
+                        bat '''
+                if not exist "reports\\junit-report" mkdir "reports\\junit-report"
+                if not exist "reports\\allure-results" mkdir "reports\\allure-results"
+            '''
 
                         def projectFlag = params.BROWSER == 'all'
                             ? ''
@@ -82,17 +85,18 @@
                         echo 'Starting Playwright test execution...'
 
                         withEnv(["ENV=${params.ENVIRONMENT}"]) {
-                            sh "npx playwright test ${projectFlag} ${grepFlag}"
+                            bat "npx playwright test ${projectFlag} ${grepFlag}"
                         }
 
                         echo 'Checking generated Allure results...'
 
-                        bat '''
-                            echo "Allure results directory:"
-                            ls -lah reports/allure-results || true
-                            echo "Generated result files:"
-                            find reports/allure-results -type f -name '*-result.json' -print || true
-                        '''
+                        powershell '''
+                if (Test-Path "reports/allure-results") {
+                    Get-ChildItem "reports/allure-results" -File
+                } else {
+                    Write-Host "Allure results directory not found."
+                }
+            '''
 
                         echo 'Playwright execution completed.'
                     }
@@ -104,57 +108,61 @@
             always {
                 script {
                     // 1. Publish JUnit Report
-                    try {
-                        echo 'Publishing JUnit report...'
-                        junit(
-                            allowEmptyResults: true,
-                            testResults: 'reports/junit-report/results.xml'
-                        )
-                    } catch (err) {
-                        echo "JUnit publishing failed: ${err}"
-                    }
+                    // Publish JUnit Report
+try {
+    echo 'Publishing JUnit report...'
 
-                    // 2. Generate and Publish Allure Report
-                    try {
-                        echo 'Checking Allure results...'
+    junit(
+        allowEmptyResults: true,
+        testResults: 'reports/junit-report/results.xml'
+    )
+} catch (err) {
+    echo "JUnit publishing failed: ${err}"
+}
 
-                        def allureResults = sh(
-                            script: "find reports/allure-results -type f -name '*-result.json' -print -quit 2>/dev/null || true",
-                            returnStdout: true
-                        ).trim()
+// Publish Allure Report
+try {
+    echo 'Checking Allure results...'
 
-                        if (allureResults) {
-                            echo 'Allure results found. Generating report...'
+    def allureResults = powershell(
+        returnStdout: true,
+        script: '''
+            $file = Get-ChildItem "reports/allure-results" `
+                -Filter "*-result.json" `
+                -File -ErrorAction SilentlyContinue |
+                Select-Object -First 1
 
-                            // Generate Allure HTML report
-                            sh 'npm run allure:generate'
+            if ($file) {
+                Write-Output $file.Name
+            }
+        '''
+    ).trim()
 
-                            // Publish Allure report using Jenkins plugin
-                            allure([
-                                includeProperties: false,
-                                jdk: '',
-                                results: [[path: 'reports/allure-results']]
-                            ])
+    if (allureResults) {
+        echo 'Allure results found. Publishing report...'
 
-                            echo 'Allure report published successfully.'
-                        } else {
-                            echo 'No Allure result JSON files found. Skipping Allure publishing.'
-                        }
-                    } catch (err) {
-                        echo "Allure reporting failed: ${err}"
-                    }
+        allure([
+            includeProperties: false,
+            jdk: '',
+            results: [[path: 'reports/allure-results']]
+        ])
+    } else {
+        echo 'No Allure result JSON files found.'
+    }
 
-                    // 3. Archive Reports and Test Artifacts
-                    try {
-                        echo 'Archiving reports and test artifacts...'
+} catch (err) {
+    echo "Allure reporting failed: ${err}"
+}
 
-                        archiveArtifacts(
-                            artifacts: 'reports/**, test-results/**',
-                            allowEmptyArchive: true
-                        )
-                    } catch (err) {
-                        echo "Artifact archiving failed: ${err}"
-                    }
+// Archive reports
+try {
+    archiveArtifacts(
+        artifacts: 'reports/**, test-results/**',
+        allowEmptyArchive: true
+    )
+} catch (err) {
+    echo "Artifact archiving failed: ${err}"
+}
 
                     // 4. Publish Playwright HTML Report
                     try {
