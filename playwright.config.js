@@ -32,6 +32,9 @@ export default defineConfig({
     ["list"],
     ["html", { outputFolder: "reports/html-report" }],
     ["./utils/logger.js"],
+    ['junit', {
+      outputFile: 'reports/junit-report/results.xml'
+    }],
     [
       "allure-playwright",
       {
