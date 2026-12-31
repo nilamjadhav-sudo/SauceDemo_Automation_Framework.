@@ -78,3 +78,36 @@
 2026-12-21 23:40:38 ✗ [FAIL] Test failed: TC_CART_08 — Checkout button navigates to checkout step one
 2026-12-22 12:28:09 ✗ [FAIL] Test failed: TC_INV_12 — Open product details page Steps: Click a product name
 2026-12-22 12:28:39 ✗ [FAIL] Test failed: TC_INV_12 — Open product details page Steps: Click a product name
+2026-12-22 12:51:02 ✗ [FAIL] Test failed: TC_CART_02 — Added items appear in the cart
+2026-12-22 12:51:02 ✗ [FAIL] Test failed: TC_CART_05 — Product price is correct in cart
+2026-12-22 12:51:03 ✗ [FAIL] Test failed: TC_CART_04 — Remove item from the cart page 
+2026-12-22 12:51:04 ✗ [FAIL] Test failed: TC_CART_03 — Cart page title is correct
+2026-12-22 12:51:04 ✗ [FAIL] Test failed: TC_CART_06 — Continue shopping returns to inventory
+2026-12-22 12:51:09 ✗ [FAIL] Test failed: TC_CART_07 — Items persist after continue shopping
+2026-12-22 12:51:11 ✗ [FAIL] Test failed: TC_CART_08 — Checkout button navigates to checkout step one
+2026-12-22 13:18:38 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:22:57 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:23:30 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:28:14 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:30:09 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:32:23 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:36:05 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:36:43 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:37:08 ✗ [FAIL] Test failed: TC_CHECKOUT_SUMMARY_02 — Order summary total = subtotal + tax
+2026-12-22 13:48:37 ✗ [FAIL] Test failed: TC_CHECKOUT_CANCEL_03 — Cancel on info step returns to cart
+2026-12-22 13:48:54 ✗ [FAIL] Test failed: TC_CHECKOUT_CANCEL_03 — Cancel on info step returns to cart
+2026-12-22 13:49:28 ✗ [FAIL] Test failed: TC_CHECKOUT_CANCEL_03 — Cancel on info step returns to cart
+2026-12-22 13:50:31 ✗ [FAIL] Test failed: TC_CHECKOUT_CANCEL_03 — Cancel on info step returns to cart
+2026-12-23 00:18:24 ✗ [FAIL] Test failed: TC_CHECKOUT_RANDOM_06
+2026-12-23 00:19:37 ✗ [FAIL] Test failed: TC_CHECKOUT_RANDOM_06
+2026-12-23 00:33:08 ✗ [FAIL] Test failed: TC_CHECKOUT_CONFIRM_TEXT_05
+2026-12-23 20:29:40 ✗ [FAIL] Test failed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-23 20:32:11 ✗ [FAIL] Test failed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-23 23:08:40 ✗ [FAIL] Test failed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-23 23:10:20 ✗ [FAIL] Test failed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-23 23:12:22 ✗ [FAIL] Test failed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-23 23:15:23 ✗ [FAIL] Test failed: TC_E2E_01 — Full purchase journey, login to confirmation @smoke @e2e
+2026-12-24 22:35:36 ✗ [FAIL] Test failed: TC_E2E_2 — Two separate purchases in a single session
+2026-12-24 23:12:13 ✗ [FAIL] Test failed: TC_INV_15 - Handle the FaceBook Window on inventory page 
+2026-12-24 23:12:55 ✗ [FAIL] Test failed: TC_INV_15 - Handle the FaceBook Window on inventory page 
+2026-12-24 23:16:14 ✗ [FAIL] Test failed: TC_CHECKOUT_RANDOM_06

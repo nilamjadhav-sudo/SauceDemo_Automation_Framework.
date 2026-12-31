@@ -1,0 +1,2 @@
+Product added succesufully and validate cart count
+Product remove succesufully and validate cart count

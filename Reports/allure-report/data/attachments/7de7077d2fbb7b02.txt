@@ -1,0 +1,3 @@
+Item Total is locator('//div[@data-test="subtotal-label"]')
+Item Tax ia: locator('//div[@data-test="tax-label"]')
+Total: locator('//div[@data-test="total-label"]')

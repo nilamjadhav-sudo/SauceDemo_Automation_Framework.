@@ -7,17 +7,15 @@ import { equal } from "node:assert";
 
 
 
-test("TC_CART_01 — Cart badge reflects number of added items @smoke", async ({ loginpage }) => {
+test("TC_CART_01 — Cart badge reflects number of added items @smoke", async ({ loginpage, inventory }) => {
 
-    const inventory = new Inventory(loginpage);
+
     await inventory.addmultipleproducttocart(["Sauce Labs Backpack", "Sauce Labs Bike Light"]);
     await inventory.cartProductCount('2');
     await inventory.waitforpage();
 })
 
-test("TC_CART_02 — Added items appear in the cart", async ({ loginpage }) => {
-    const inventory = new Inventory(loginpage);
-    const cart = new Cart(loginpage);
+test("TC_CART_02 — Added items appear in the cart", async ({ loginpage, inventory, cart }) => {
     await inventory.addmultipleproducttocart(["Sauce Labs Backpack", "Sauce Labs Bike Light"]);
     await inventory.cartpageLink();
     await cart.verifycartlist(["Sauce Labs Backpack", "Sauce Labs Bike Light"], [1, 1]);
@@ -26,10 +24,7 @@ test("TC_CART_02 — Added items appear in the cart", async ({ loginpage }) => {
 
 })
 
-test("TC_CART_03 — Cart page title is correct", async ({ loginpage }) => {
-
-    const inventory = new Inventory(loginpage);
-    const cart = new Cart(loginpage);
+test("TC_CART_03 — Cart page title is correct", async ({ loginpage, inventory, cart }) => {
     await inventory.addmultipleproducttocart(["Sauce Labs Backpack", "Sauce Labs Bike Light"]);
     await inventory.cartpageLink();
     await cart.validatetitle();
@@ -37,9 +32,7 @@ test("TC_CART_03 — Cart page title is correct", async ({ loginpage }) => {
 
 })
 
-test("TC_CART_04 — Remove item from the cart page ", async ({ loginpage }) => {
-    const inventory = new Inventory(loginpage);
-    const cart = new Cart(loginpage);
+test("TC_CART_04 — Remove item from the cart page ", async ({ loginpage, inventory, cart }) => {
     await inventory.addtoCart("Sauce Labs Backpack");
     await inventory.cartpageLink();
     await cart.removeClick("Sauce Labs Backpack");
@@ -47,10 +40,8 @@ test("TC_CART_04 — Remove item from the cart page ", async ({ loginpage }) => 
 
 })
 
-test("TC_CART_05 — Product price is correct in cart", async ({ loginpage }) => {
+test("TC_CART_05 — Product price is correct in cart", async ({ loginpage, inventory, cart }) => {
 
-    const inventory = new Inventory(loginpage);
-    const cart = new Cart(loginpage);
     await inventory.addtoCart("Sauce Labs Backpack");
     const price = await cart.getProductPrice("Sauce Labs Backpack");
     await inventory.cartpageLink();
@@ -59,18 +50,15 @@ test("TC_CART_05 — Product price is correct in cart", async ({ loginpage }) =>
 
 })
 
-test("TC_CART_06 — Continue shopping returns to inventory", async ({ loginpage, page }) => {
-    const inventory = new Inventory(loginpage);
-    const cart = new Cart(loginpage);
+test("TC_CART_06 — Continue shopping returns to inventory", async ({ loginpage, page, inventory, cart }) => {
+
     await inventory.addtoCart("Sauce Labs Backpack");
     await inventory.cartpageLink();
     await cart.ContinueShopping();
     await expect(page).toHaveURL(ROUTES.INVENTORY)
 })
 
-test("TC_CART_07 — Items persist after continue shopping", async ({ loginpage }) => {
-    const inventory = new Inventory(loginpage);
-    const cart = new Cart(loginpage);
+test("TC_CART_07 — Items persist after continue shopping", async ({ loginpage, inventory, cart }) => {
     await inventory.addtoCart("Sauce Labs Backpack");
     await inventory.cartpageLink();
     await cart.ContinueShopping();
@@ -80,16 +68,11 @@ test("TC_CART_07 — Items persist after continue shopping", async ({ loginpage 
 
 })
 
-test("TC_CART_08 — Checkout button navigates to checkout step one", async ({ loginpage }) => {
-    const inventory = new Inventory(loginpage);
-    const cart = new Cart(loginpage);
-    const chkout = new Checkout(loginpage);
+test("TC_CART_08 — Checkout button navigates to checkout step one", async ({ loginpage, inventory, cart, checkout }) => {
+
+
     await inventory.addtoCart("Sauce Labs Backpack");
     await inventory.cartpageLink();
     await cart.clickCheckout();
-    await chkout.validatetitle();
-
-
-
+    await checkout.validatetitle();
 })
-

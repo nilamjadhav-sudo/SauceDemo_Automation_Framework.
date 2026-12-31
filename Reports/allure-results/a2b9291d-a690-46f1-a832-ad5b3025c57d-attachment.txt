@@ -1,0 +1,6 @@
+Adding product: Sauce Labs Backpack
+Adding product: Sauce Labs Bike Light
+Expected product names are: Sauce Labs Backpack
+Cart List product count is: 1
+Expected product names are: Sauce Labs Bike Light
+Cart List product count is: 1

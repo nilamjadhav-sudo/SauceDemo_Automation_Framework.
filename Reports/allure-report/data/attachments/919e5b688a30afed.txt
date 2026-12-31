@@ -1,0 +1,1 @@
+Inventory product count: undefined

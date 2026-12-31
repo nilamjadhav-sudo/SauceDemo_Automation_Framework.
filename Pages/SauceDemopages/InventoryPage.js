@@ -1,7 +1,7 @@
 import { test as base, expect } from "@playwright/test";
 import { BasePage } from "./Basepage";
 import { slugify } from "../../utils/stringUtils.js";
-import { OPTIONS } from "../../utils/constant.js";
+import { OPTIONS, MESSAGES } from "../../utils/constant.js";
 
 
 
@@ -9,6 +9,7 @@ class Inventory extends BasePage {
   constructor(page) {
     super(page);
     this.page = page;
+    this.inventorytitle = page.locator('.title');
     this.inventoryItems = page.locator(".inventory_item");
     this.itemName = page.locator(".inventory_item_name ");
     this.itemPrice = page.locator(".inventory_item_price");
@@ -18,6 +19,13 @@ class Inventory extends BasePage {
     this.menu = page.locator('//button[text()="Open Menu"]');
     this.logoutbutton = page.locator("#logout_sidebar_link");
     this.sortdropdown = page.locator('//select[@data-test="product-sort-container"]');
+    this.resetApp = page.locator("#reset_sidebar_link");
+
+
+    this.socialX = page.locator('.social_x');
+    this.facebook = page.locator('.social_facebook');
+    this.linkedIN = page.locator('.social_linkedin');
+
 
 
   }
@@ -48,6 +56,10 @@ class Inventory extends BasePage {
 
   }
 
+  async verifyINVtitle() {
+    await expect(this.inventorytitle).toHaveText(MESSAGES.PRODUCTS)
+  }
+
   async cartpageLink() {
     await this.click(this.cartLink);
   }
@@ -60,6 +72,11 @@ class Inventory extends BasePage {
     await this.click(this.menu);
     await this.click(this.logoutbutton);
 
+  }
+
+  async reset() {
+    await this.click(this.menu);
+    await this.click(this.resetApp);
   }
 
   async verifyinventoryproductcount(expectedcount) {
@@ -159,8 +176,46 @@ class Inventory extends BasePage {
   }
 
 
+  async HandleXwindow() {
+
+    const [popup] = await Promise.all([
+      this.page.waitForEvent("popup"),
+      this.socialX.click()
+
+    ]);
+
+    console.log("Popup capture successfully");
+    console.log("Total Windows are:", this.page.context().pages().length);
+    await expect(popup).toHaveURL(/saucelabs/);
+
+  }
+
+
+
+  async HandleLNwindow() {
+    const [popup] = await Promise.all([
+      this.page.waitForEvent("popup"),
+      this.linkedIN.click()
+    ]);
+
+    console.log("Popup caputre successfully");
+    console.log("Total windows are:", this.page.context().pages().length);
+    await expect(popup).toHaveURL(/linkedin/);
+  }
+
+
+
+  async HandleFacebookWindow() {
+    const [popup] = await Promise.all([
+      this.page.waitForEvent("popup"),
+      this.facebook.click()
+    ]);
+    console.log("Popup capture successfully");
+    console.log("Total Windows are:", this.page.context().pages().length);
+    await expect(popup).toHaveURL(/facebook/);
+    await expect(popup).toHaveTitle("Sauce Labs | Facebook");
+  }
+
+
 }
-
-
-
 export { Inventory };

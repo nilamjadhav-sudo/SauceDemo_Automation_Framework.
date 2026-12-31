@@ -1,0 +1,10 @@
+Adding product: Sauce Labs Backpack
+Adding product: Sauce Labs Bike Light
+Adding product: Sauce Labs Onesie
+Item Total is Item total: $39.98
+Item Tax ia: Tax: $3.20
+Total: Total: $43.18
+Price: Item total: $39.98
+Tax: 3.2
+Total: 43.18
+Expected Subtotal: 43.18
